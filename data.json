@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T10:55:56.760Z",
+  "updated_at": "2026-11-28T18:42:07.995Z",
   "totalMembers": 25,
-  "onlineCount": 14,
+  "onlineCount": 11,
   "voiceCount": 0,
   "messages": [
     {
@@ -11,7 +11,7 @@
       "time": "2026-11-16T02:11:20.867Z",
       "attachments": [
         {
-          "url": "https://cdn.discordapp.com/attachments/1414127533917605999/1571709227594940498/image.png?ex=6b0b89c8&is=6b0a3848&hm=a8a1c6a957986e6fe1b341d13f3fef491ac2192f6fe04b3321f896480abea96c&",
+          "url": "https://cdn.discordapp.com/attachments/1414127533917605999/1571709227594940498/image.png?ex=6b0c3288&is=6b0ae108&hm=c883328a8841a6770b77f365dfac9572af335cbe4a74279e50f4987544346dff&",
           "contentType": "image/png"
         }
       ]
