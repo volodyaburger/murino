@@ -1,9 +1,16 @@
 {
-  "updated_at": "2026-12-07T04:20:21.492Z",
+  "updated_at": "2026-12-07T15:57:56.241Z",
   "totalMembers": 25,
-  "onlineCount": 7,
+  "onlineCount": 13,
   "voiceCount": 0,
   "messages": [
+    {
+      "author": "volodyaburger",
+      "avatar": "https://cdn.discordapp.com/avatars/800940579461922826/a_02fc40eefa3a4c0eba30838a31295fed.gif",
+      "content": "зимней сборки не будет у разработчика тяжелая депрессия",
+      "time": "2026-12-07T04:50:38.425Z",
+      "attachments": []
+    },
     {
       "author": "volodyaburger",
       "avatar": "https://cdn.discordapp.com/avatars/800940579461922826/a_02fc40eefa3a4c0eba30838a31295fed.gif",
@@ -11,7 +18,7 @@
       "time": "2026-11-16T02:11:20.867Z",
       "attachments": [
         {
-          "url": "https://cdn.discordapp.com/attachments/1414127533917605999/1571709227594940498/image.png?ex=6b176748&is=6b1615c8&hm=cb6adaf0bcd64b5ca34d150b0ef34be5bf7bb467a7ebd680fc2bcfdc615578a8&",
+          "url": "https://cdn.discordapp.com/attachments/1414127533917605999/1571709227594940498/image.png?ex=6b181008&is=6b16be88&hm=b83b33553f13392d85f482b0526df5319769de391e13adf75dca84eea759d7a1&",
           "contentType": "image/png"
         }
       ]
@@ -30,7 +37,7 @@
       "time": "2026-11-14T07:03:31.382Z",
       "attachments": [
         {
-          "url": "https://cdn.discordapp.com/attachments/1414127533917605999/1571057980114214982/image.png?ex=6b170303&is=6b15b183&hm=a29ad9bf60cbef810a744409a732e70b36323a1c955f31e384104bf48e1b6ff3&",
+          "url": "https://cdn.discordapp.com/attachments/1414127533917605999/1571057980114214982/image.png?ex=6b17abc3&is=6b165a43&hm=df74dcd639229fd8517f1d9316876d73617ece21a7fb60bdeabce116aaae0ff6&",
           "contentType": "image/png"
         }
       ]
@@ -42,17 +49,10 @@
       "time": "2026-11-09T22:07:43.724Z",
       "attachments": [
         {
-          "url": "https://cdn.discordapp.com/attachments/1414127533917605999/1569473591689355334/IMG_9978.jpg?ex=6b172e2f&is=6b15dcaf&hm=df646492fe8a286f1bdb16c4e56fd9b1c4deec53adaba4ef13eb1feeac41bcbf&",
+          "url": "https://cdn.discordapp.com/attachments/1414127533917605999/1569473591689355334/IMG_9978.jpg?ex=6b17d6ef&is=6b16856f&hm=67748dc1b42818a9218823a9487f82a0a6d499fe4c4ee6615ff4ad187e732d52&",
           "contentType": "image/jpeg"
         }
       ]
-    },
-    {
-      "author": "bazzirovaniy_minion",
-      "avatar": "https://cdn.discordapp.com/avatars/885138792133050439/e8842eeb24dd74e298192e4de815c9ec.webp",
-      "content": "https://cdn.discordapp.com/attachments/1015012244582563860/1569453852636483604/VID_20261105_225524_563.gif",
-      "time": "2026-11-09T22:02:37.374Z",
-      "attachments": []
     }
   ]
 }
