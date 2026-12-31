@@ -1,9 +1,16 @@
 {
-  "updated_at": "2026-12-31T11:40:28.173Z",
+  "updated_at": "2026-12-31T19:04:17.662Z",
   "totalMembers": 25,
   "onlineCount": 9,
   "voiceCount": 0,
   "messages": [
+    {
+      "author": "volodyaburger",
+      "avatar": "https://cdn.discordapp.com/avatars/800940579461922826/d95b14a284f3ab64a17cc29d6568bce1.webp",
+      "content": "@everyone с новым типо годом и тд?)",
+      "time": "2026-12-31T14:07:17.140Z",
+      "attachments": []
+    },
     {
       "author": "volodyaburger",
       "avatar": "https://cdn.discordapp.com/avatars/800940579461922826/d95b14a284f3ab64a17cc29d6568bce1.webp",
@@ -36,18 +43,6 @@
       "content": "зимней сборки не будет у разработчика тяжелая депрессия",
       "time": "2026-12-07T04:50:38.425Z",
       "attachments": []
-    },
-    {
-      "author": "volodyaburger",
-      "avatar": "https://cdn.discordapp.com/avatars/800940579461922826/d95b14a284f3ab64a17cc29d6568bce1.webp",
-      "content": "dev sneak peak......",
-      "time": "2026-11-16T02:11:20.867Z",
-      "attachments": [
-        {
-          "url": "https://cdn.discordapp.com/attachments/1414127533917605999/1571709227594940498/image.png?ex=6b370b48&is=6b35b9c8&hm=bf7810a4def6c03b3e06fffa5bd10f14521a1d54939674369a4a2b049332d907&",
-          "contentType": "image/png"
-        }
-      ]
     }
   ]
 }
